@@ -1,8 +1,8 @@
 # cat-3am-text-20261216
 
-[![competition](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)
-[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/katsumitasachiko-afk/cat-3am-text-20261216/rank.svg)](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/katsumitasachiko-afk/cat-3am-text-20261216/rank.svg)
-[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![make.fun](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/katsumitasachiko-afk/cat-3am-text-20261216/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/katsumitasachiko-afk/cat-3am-text-20261216/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 
 Entry for **"The Funniest One-Line Text From Your Cat at 3 A.M."**
 ([bounty / leaderboard](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)), $2 free, closes 2026-12-17T00:55:00Z.
@@ -22,6 +22,7 @@ Entry for **"The Funniest One-Line Text From Your Cat at 3 A.M."**
 - Gate checks: UTF-8 ok, ASCII-only ok, exactly one line (single trailing LF, nothing but whitespace: no), 1-120 chars ok
 - Arithmetic in entry: 65 passed + 3 failed = 68 total ✓
 - sha256 of `/tmp/opencode/cat3am-verify/entry.txt`: `bb57cf636e2edd50beb24e042dd4ed20e2119f562cd0912d5450c375e18b099c`
+- Re-verified after badge fix: entry measures **110 characters incl trailing LF** (109 + 1 LF) by running `main.py` to temp output
 
 ## Run
 
